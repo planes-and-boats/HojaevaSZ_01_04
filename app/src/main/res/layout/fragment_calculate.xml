@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".FragmentCalculate">
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:background="@drawable/arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/TitleCalculate"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginVertical="41dp"
+        android:orientation="vertical"
+        android:background="@color/lightGreen">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="34dp"
+            android:layout_marginLeft="37dp"
+            android:layout_marginRight="24dp"
+            android:background="@drawable/bg_white_cor10_border"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="20dp"
+                android:text="@string/SubtitleHow"/>
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/sValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:valueFrom="30000"
+                android:valueTo="100000"
+                android:stepSize="5000"
+                app:thumbColor="@color/lightGreen"
+                app:trackColor="@color/Gray"
+                android:layout_marginTop="10dp"/>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginBottom="10dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:text="@string/LimitMin"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:textSize="12sp"
+                    android:text="@string/LimitMax"/>
+            </GridLayout>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="12sp"
+            android:textColorHint="@color/black"
+            android:textColor="@color/black"
+            android:padding="10dp"
+            android:inputType="number"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_white_cor10"
+            android:hint="@string/SubtitleTime"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCalculate"
+            android:background="@drawable/button_bg_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ButtonResult"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:textSize="24dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="15dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginHorizontal="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/DefaultResult"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingBottom="25dp"
+            android:paddingTop="8dp"
+            android:paddingHorizontal="5dp"
+            android:background="@drawable/bg_white_cor20"/>
+    </LinearLayout>
+
+</LinearLayout>

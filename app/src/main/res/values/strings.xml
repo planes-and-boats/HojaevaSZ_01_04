@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">HojaevaSZ_01_04</string>
+
+    <string name="TitleReg">Регистрация</string>
+    <string name="SubtitleReg">Введите ваш логин и пароль</string>
+    <string name="Login">Логин</string>
+    <string name="Password">Пароль</string>
+    <string name="ButtonLogIn">Войти</string>
+    <string name="ButtonBack">На главное меню</string>
+    <string name="SubtitleHow">Сколько вам нужно</string>
+    <string name="ButtonResult">Рассчитать</string>
+    <string name="DefaultResult">ежемесечный платёж</string>
+    <string name="ButtonBackToReg">Регистрация</string>
+    <string name="TitleCalculate">Кредитный калькулятор</string>
+    <string name="DefaultSum">Сумма кредита</string>
+    <string name="DefaultTime">срок кредита</string>
+    <string name="SubtitleTime">Введите срок кредита</string>
+    <string name="MessEmptyReg">Введите все даные для входа.</string>
+    <string name="MessWrongReg">Неверный логин или пароль.</string>
+    <string name="MessEmptyData">Введите все данные для расчета.</string>
+    <string name="LimitMin">от 30 000</string>
+    <string name="LimitMax">до 100 000</string>
+</resources>
